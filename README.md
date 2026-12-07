@@ -3,6 +3,9 @@ Proyecto de bioinformática para procesar automáticamente una serie de muestras
 
 # 2-Tener en cuenta
 -Para leer bien este readme se recomienda verlo en modo código para que las lineas no se mezclen
+-Los scripts se han de usar desde dentro del directorio scripts. Para iniciar cada uno se ha de poner:
+      -Script 1 (filtrar.sh): ./filtrar.sh
+      -Script 2 (medidor_2.sh): ./medidor_2.sh
 -Los scripts solo funcionan si las secuencias son de una única línea y si están marcados con PASS las que se buscan filtrar.
 -El directorio con los datos originales que hay en este proyecto están subidos sin los accesos restringidos ya que no me dejaba enviarlos (Pero mientras se hacia el proyecto si que tenian el acceso restringido).
 -Los resultados no se guardan en el directorio resultados de forma automática. Si no que se guardan en la ruta (). Esto se hace a propósito para que los puedas ver y asegurarte de que no hayan errores antes de ponerlo en el directorio resultados (Esto se debe a que en mi cabeza el directorio resultados es solo para los archivos que ya se sabe que han pasado correctamente sus procedimientos y tienen todo lo necesario para ser enviados)
