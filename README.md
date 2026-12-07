@@ -30,8 +30,27 @@ variable (Aquí no hay nada)
 # 3.1.1-Descripción/explicación del script_1
 Este script procesa los archivos .fasta del directorio datos_crudos para seleccionar las secuencias que se encuentran identificadas mediante "PASS" y guardarlas con el sufijo *_filt.fasta
 # 3.1.2-Pseudocódigo del script_1
+Bloque 1
+      Indicar mediante variables una ruta para la entrada (datos_proyecto_final) y otra para la salida (filtrado)
+Bloque 2
+      Recorrer todos los archivos de la carpeta de entrada que esten en .fasta (*.fasta)
+      Quitarles la extension .fasta para quedarme unicamente con el nombre
+Bloque 3
+      Buscar dentro de los archivos las lineas con PASS y su linea de debajo (Ya que esta contiene la secuencia)
+      Quitar las lineas con guiones para limpiar el resultado
+      Guardar lo que quede en la carpeta de salida añadiendo _filt.fasta al nombre
 
 # 3.2-Script_2 "medidor_2.sh"
 # 3.2.1-Descripción/explicación del script_2
 Este script procesa los archivos .fasta filtrados previamente y contabiliza sus secuencias para organizarlos según su cantidad (30000< Alta) (3000> Media >1000) (10000> Baja)
 # 3.2.2-Pseudocódigo del script_2
+Bloque 1
+      Indicar mediante variables una ruta para la entrada (filtrado), salida (datos_organizados) y otra para referirme al archivo final (clasificacion.txt) 
+Bloque 2
+      Crear una ruta de salida en caso de que haya errores (Salida). Me pareció buena idea ya que el script de filtrado me fallo
+      Crear una especie de tabla o algo asi para ordenar los nombres y la calidad
+      Usar el > una unica vez para evitar que se me mezclen datos y empezar con un archivo limpio
+Bloque 3
+      Hacer algo para evitar que en los nombres me aparezcan la ruta de cada .fasta (Ya me ha pasado antes)
+      Organizar los archivos según su cantidad de secuencias (Para esto usaremos if, elif y else)
+      Poner los datos obtenidos en la tabla de antes
