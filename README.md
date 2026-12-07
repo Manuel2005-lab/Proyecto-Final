@@ -1,5 +1,5 @@
 # 1-Descripción general del Proyecto-Final
-Proyecto de bioinformática para procesar automáticamente una serie de muestras y bajo unos criterios de calidad poner que secuencias son aptas para determinar la calidad de cada muestra
+Proyecto de bioinformática para procesar automáticamente una serie de muestras y bajo unos criterios de calidad poner que secuencias son aptas para determinar la calidad de cada muestra. Los scripts solo funcionan si las secuencias son de una única línea y si están marcados con PASS los que se buscan filtrar
 
 # 2-Organización de los directorios y explicación de estos
 El proyecto tiene esta organización de directorios:
@@ -28,10 +28,10 @@ variable (Aquí no hay nada)
 # 3-Scripts
 # 3.1-Script_1 "filtrar.sh"
 # 3.1.1-Descripción/explicación del script_1
-
+Este script procesa los archivos .fasta del directorio datos_crudos para seleccionar las secuencias que se encuentran identificadas mediante "PASS" y guardarlas con el sufijo *_filt.fasta
 # 3.1.2-Pseudocódigo del script_1
 
 # 3.2-Script_2 "medidor_2.sh"
-# 3.2.1-Descripción/explicación del script_1
-
-# 3.2.2-Pseudocódigo del script_1
+# 3.2.1-Descripción/explicación del script_2
+Este script procesa los archivos .fasta filtrados previamente 
+# 3.2.2-Pseudocódigo del script_2
