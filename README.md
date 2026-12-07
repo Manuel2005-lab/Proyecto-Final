@@ -1,7 +1,13 @@
 # 1-Descripción general del Proyecto-Final
-Proyecto de bioinformática para procesar automáticamente una serie de muestras y bajo unos criterios de calidad poner que secuencias son aptas para determinar la calidad de cada muestra. Los scripts solo funcionan si las secuencias son de una única línea y si están marcados con PASS los que se buscan filtrar.
+Proyecto de bioinformática para procesar automáticamente una serie de muestras y bajo unos criterios de calidad poner que secuencias son aptas para determinar la calidad de cada muestra. 
 
-# 2-Organización de los directorios y explicación de estos
+# 2-Tener en cuenta
+-Para leer bien este readme se recomienda verlo en modo código para que las lineas no se mezclen
+-Los scripts solo funcionan si las secuencias son de una única línea y si están marcados con PASS las que se buscan filtrar.
+-El directorio con los datos originales que hay en este proyecto están subidos sin los accesos restringidos ya que no me dejaba enviarlos (Pero mientras se hacia el proyecto si que tenian el acceso restringido).
+-Los resultados no se guardan en el directorio resultados de forma automática. Si no que se guardan en la ruta (). Esto se hace a propósito para que los puedas ver y asegurarte de que no hayan errores antes de ponerlo en el directorio resultados (Esto se debe a que en mi cabeza el directorio resultados es solo para los archivos que ya se sabe que han pasado correctamente sus procedimientos y tienen todo lo necesario para ser enviados)
+
+# 3-Organización de los directorios y explicación de estos
 El proyecto tiene esta organización de directorios:
 datos (Aquí están todos los datos a utilizar)
       datos_crudos (Aquí se almacena una copia de los datos originales para poder trabajar con ella)
@@ -25,12 +31,12 @@ scripts (Aquí están los scripts a utilizar)
     medidor_2.sh (Es el segundo script que se ha de utilizar. Su función es organizar por tamaños)
 variable (Aquí no hay nada)
 
-# 3-Scripts
-# 3.1-Script_1 "filtrar.sh"
-# 3.1.1-Descripción/explicación del script_1
+# 4-Scripts
+# 4.1-Script_1 "filtrar.sh"
+# 4.1.1-Descripción/explicación del script_1
 Este script procesa los archivos .fasta del directorio datos_crudos para seleccionar las secuencias que se encuentran identificadas mediante "PASS" y guardarlas con el sufijo *_filt.fasta.
 
-# 3.1.2-Pseudocódigo del script_1
+# 4.1.2-Pseudocódigo del script_1
 Bloque 1
       Indicar mediante variables una ruta para la entrada (datos_proyecto_final) y otra para la salida (filtrado).
 Bloque 2
@@ -41,11 +47,11 @@ Bloque 3
       Quitar las lineas con guiones para limpiar el resultado.
       Guardar lo que quede en la carpeta de salida añadiendo _filt.fasta al nombre.
 
-# 3.2-Script_2 "medidor_2.sh"
-# 3.2.1-Descripción/explicación del script_2
+# 4.2-Script_2 "medidor_2.sh"
+# 4.2.1-Descripción/explicación del script_2
 Este script procesa los archivos .fasta filtrados previamente y contabiliza sus secuencias para organizarlos según su cantidad (30000< Alta) (3000> Media >1000) (10000> Baja).
 
-# 3.2.2-Pseudocódigo del script_2
+# 4.2.2-Pseudocódigo del script_2
 Bloque 1
       Indicar mediante variables una ruta para la entrada (filtrado), salida (datos_organizados) y otra para referirme al archivo final (clasificacion.txt).
 Bloque 2
