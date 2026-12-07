@@ -33,5 +33,5 @@ Este script procesa los archivos .fasta del directorio datos_crudos para selecci
 
 # 3.2-Script_2 "medidor_2.sh"
 # 3.2.1-Descripción/explicación del script_2
-Este script procesa los archivos .fasta filtrados previamente y contabiliza sus secuencias para organizarlos según su cantidad (30000< Grande) (3000> Mediano >1000) (10000> Pequeño)
+Este script procesa los archivos .fasta filtrados previamente y contabiliza sus secuencias para organizarlos según su cantidad (30000< Alta) (3000> Media >1000) (10000> Baja)
 # 3.2.2-Pseudocódigo del script_2
